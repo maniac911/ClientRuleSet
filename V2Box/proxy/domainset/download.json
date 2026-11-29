@@ -290,6 +290,7 @@
       "apache.is.co.za",
       "apache.saix.net",
       "apache.uvigo.es",
+      "apt.armbian.com",
       "apt.izzysoft.de",
       "c.1password.com",
       "cdn.altstore.io",
@@ -394,6 +395,7 @@
       "archlinux.nic.cz",
       "aus5.mozilla.org",
       "b2.mcarchive.net",
+      "beta.armbian.com",
       "boot.netboot.xyz",
       "cdimage.kali.org",
       "cdn.opensuse.org",
@@ -405,9 +407,7 @@
       "debian.carnet.hr",
       "debian.otenet.gr",
       "debian.uevora.pt",
-      "debian.volia.net",
-      "dl.cloudsmith.io",
-      "dl.getaurora.dev"
+      "debian.volia.net"
     ]
   },
   {
@@ -419,6 +419,8 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 2 · proxy",
     "isEnable": true,
     "list": [
+      "dl.cloudsmith.io",
+      "dl.getaurora.dev",
       "dl.tailscale.com",
       "dl.thorium.rocks",
       "down.filen-1.net",
@@ -695,6 +697,7 @@
       "ftp.tu-chemnitz.de",
       "ftpmirror.your.org",
       "ftpserv.tudelft.nl",
+      "github.armbian.com",
       "index.rubygems.org",
       "maven.fabricmc.net",
       "maven.is-quite.gay",
@@ -815,10 +818,7 @@
       "ftp.uni-bayreuth.de",
       "ftp.uni-hannover.de",
       "go.opentelemetry.io",
-      "kali.cs.nycu.edu.tw",
-      "launcher.mojang.com",
-      "lethe.chinstrap.org",
-      "level3.blizzard.com"
+      "kali.cs.nycu.edu.tw"
     ]
   },
   {
@@ -830,6 +830,9 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 3 · proxy",
     "isEnable": true,
     "list": [
+      "launcher.mojang.com",
+      "lethe.chinstrap.org",
+      "level3.blizzard.com",
       "lidsol.fi-b.unam.mx",
       "maven.neoforged.net",
       "merlin.fit.vutbr.cz",
@@ -1226,10 +1229,7 @@
       "mirror.ietlucknow.ac.in",
       "mirror.intergrid.com.au",
       "mirror.internode.on.net",
-      "mirror.math.ucdavis.edu",
-      "mirror.nbtelecom.com.br",
-      "mirror.nl.altushost.com",
-      "mirror.primelink.net.id"
+      "mirror.math.ucdavis.edu"
     ]
   },
   {
@@ -1241,6 +1241,9 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 4 · proxy",
     "isEnable": true,
     "list": [
+      "mirror.nbtelecom.com.br",
+      "mirror.nl.altushost.com",
+      "mirror.primelink.net.id",
       "mirror.tw.ossplanet.net",
       "mirror.us.oneandone.net",
       "mirrors.arpnetworks.com",
@@ -1527,6 +1530,7 @@
       "regexp:(^|\\.)ossplanet\\.org$",
       "regexp:(^|\\.)packagist\\.org$",
       "regexp:(^|\\.)s3\\.yandex\\.net$",
+      "regexp:(^|\\.)sbcmirror\\.org$",
       "regexp:(^|\\.)deb\\.debian\\.org$",
       "regexp:(^|\\.)files\\.1drv\\.com$",
       "regexp:(^|\\.)freemirror\\.org$",
@@ -1879,8 +1883,7 @@
       "regexp:(^|\\.)s3-object-lambda\\.eu-west-1\\.amazonaws\\.com$",
       "regexp:(^|\\.)s3-object-lambda\\.eu-west-2\\.amazonaws\\.com$",
       "regexp:(^|\\.)s3-object-lambda\\.eu-west-3\\.amazonaws\\.com$",
-      "regexp:(^|\\.)s3-object-lambda\\.sa-east-1\\.amazonaws\\.com$",
-      "regexp:(^|\\.)s3-object-lambda\\.us-east-1\\.amazonaws\\.com$"
+      "regexp:(^|\\.)s3-object-lambda\\.sa-east-1\\.amazonaws\\.com$"
     ]
   },
   {
@@ -1892,6 +1895,7 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN-SUFFIX 2 · proxy",
     "isEnable": true,
     "list": [
+      "regexp:(^|\\.)s3-object-lambda\\.us-east-1\\.amazonaws\\.com$",
       "regexp:(^|\\.)s3-object-lambda\\.us-east-2\\.amazonaws\\.com$",
       "regexp:(^|\\.)s3-object-lambda\\.us-west-1\\.amazonaws\\.com$",
       "regexp:(^|\\.)s3-object-lambda\\.us-west-2\\.amazonaws\\.com$",

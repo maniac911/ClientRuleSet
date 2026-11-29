@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Large Files Hosting Domains
-# Last Updated: 2026-11-28T08:32:11.262Z
-# Size: 1964
+# Last Updated: 2026-11-29T08:01:30.679Z
+# Size: 1968
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains for software updating & large file hosting.
 #
-# $content-hash-v1$:W2PdD9KOJ6QF-mClW9XcwgPsNSiJLo0k7a6RshEtuNA$
+# $content-hash-v1$:vxvSGe9R3asy2nPBzBHpYA9o3RCVQqxhd1qWvHHrNaI$
 #########################################
 HOST-SUFFIX,gcr.io,reject
 HOST,ghp.ci,reject
@@ -229,6 +229,7 @@ HOST-SUFFIX,packagist.org,reject
 HOST,repo.xtom.com,reject
 HOST,repository.su,reject
 HOST-SUFFIX,s3.yandex.net,reject
+HOST-SUFFIX,sbcmirror.org,reject
 HOST,sft.if.usp.br,reject
 HOST,ubuntu.dts.mg,reject
 HOST,ubuntu.nic.cz,reject
@@ -352,6 +353,7 @@ HOST,apache.hippo.nl,reject
 HOST,apache.is.co.za,reject
 HOST,apache.saix.net,reject
 HOST,apache.uvigo.es,reject
+HOST,apt.armbian.com,reject
 HOST,apt.izzysoft.de,reject
 HOST,c.1password.com,reject
 HOST,cdn.altstore.io,reject
@@ -474,6 +476,7 @@ HOST,archlinux.nic.cz,reject
 HOST-SUFFIX,artifacts.ui.com,reject
 HOST,aus5.mozilla.org,reject
 HOST,b2.mcarchive.net,reject
+HOST,beta.armbian.com,reject
 HOST,boot.netboot.xyz,reject
 HOST,cdimage.kali.org,reject
 HOST-SUFFIX,cdn.blizzard.com,reject
@@ -806,6 +809,7 @@ HOST,ftp.tu-chemnitz.de,reject
 HOST-SUFFIX,ftp2.de.debian.org,reject
 HOST,ftpmirror.your.org,reject
 HOST,ftpserv.tudelft.nl,reject
+HOST,github.armbian.com,reject
 HOST,index.rubygems.org,reject
 HOST,maven.fabricmc.net,reject
 HOST,maven.is-quite.gay,reject
