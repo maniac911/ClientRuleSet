@@ -1,15 +1,15 @@
 # maniac911/ClientRuleSet generated rules
 
-Built from fork source commit: 1f69ca08f8d08023a3f4be846ea56f3797a81a33
-Upstream base commit: 00c58d2205eaa5990a365f2c19460d50fe3421a4
-Build-input fingerprint: 70879806689415419ef8079a7d22392ffbe8ae73aaf296fe82c208fe2a386bf9
-Build timestamp (UTC): 2026-11-29T08:02:46Z
-GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/46240430198
+Built from fork source commit: f1838e7cebcde94da68d4f30e417314f15df48a3
+Upstream base commit: d7fea5981ee770380f4a588ba1f86f35e7a1a878
+Build-input fingerprint: 1dbd2b1b3d40736aafaad4521b659b0eed76bf2e95cdc9409f7aab26bc1e732d
+Build timestamp (UTC): 2026-11-30T09:08:30Z
+GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/46387229626
 
 Dependency lock upstream-valid: true
 Dependency lock auto-repaired: false
-Dependency source lock SHA256: 1bb74316caa72af66dc3bcf74c6d4a564be54dbb3ce7b58288613019a791e1be
-Dependency resolved lock SHA256: 1bb74316caa72af66dc3bcf74c6d4a564be54dbb3ce7b58288613019a791e1be
+Dependency source lock SHA256: de036fdc2a0a6f71ab8126a583df689e4fe453518b8443bd1b4fb7628a342cc0
+Dependency resolved lock SHA256: de036fdc2a0a6f71ab8126a583df689e4fe453518b8443bd1b4fb7628a342cc0
 
 sing-box compiler release: v1.14.6
 sing-box compiler image: ghcr.io/sagernet/sing-box:v1.14.6
