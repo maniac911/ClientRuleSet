@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-11-30T09:07:42.827Z
-# Size: 4696
+# Last Updated: 2026-12-06T08:19:38.564Z
+# Size: 4703
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains object storage and static assets CDN domains.
 #
-# $content-hash-v1$:0U6wlW7KrO3YHdPNQLcfc34sV3T-LY0Tm-EIsZQwSvU$
+# $content-hash-v1$:025POXzjkrEgdiSZztwkgvLtt6POuKd_vd28B1zukcA$
 #########################################
 HOST,0x0.st,reject
 HOST,eep.io,reject
@@ -1049,6 +1049,7 @@ HOST,s3.anilist.co,reject
 HOST,s3.envato.com,reject
 HOST,s3.go2778.com,reject
 HOST,s4.anilist.co,reject
+HOST,s53.erome.com,reject
 HOST,sat.windy.com,reject
 HOST-SUFFIX,sendspace.com,reject
 HOST-SUFFIX,sfbassets.com,reject
@@ -1792,6 +1793,7 @@ HOST,assets.volvo.com,reject
 HOST,assets.xmind.net,reject
 HOST,assets.zephr.com,reject
 HOST,assets2.canny.io,reject
+HOST,avatar.erome.com,reject
 HOST,badges.gitter.im,reject
 HOST-SUFFIX,blackbaudcdn.net,reject
 HOST-SUFFIX,blink-script.com,reject
@@ -1892,6 +1894,7 @@ HOST,f.convertkit.com,reject
 HOST-SUFFIX,fakestoreapi.com,reject
 HOST,fast.appcues.com,reject
 HOST,fdn.gsmarena.com,reject
+HOST,file-paa.zoom.us,reject
 HOST-SUFFIX,files.bbci.co.uk,reject
 HOST-SUFFIX,files.gitbook.io,reject
 HOST,files.stripe.com,reject
@@ -1938,6 +1941,7 @@ HOST,images2.vudu.com,reject
 HOST-SUFFIX,img-dpreview.com,reject
 HOST,img.adspower.net,reject
 HOST,img.badgesize.io,reject
+HOST,img.cf.47news.jp,reject
 HOST,img.connatix.com,reject
 HOST,img.highporn.net,reject
 HOST,img.informer.com,reject
@@ -2621,6 +2625,7 @@ HOST,imagecdn.mixlr.com,reject
 HOST,imageio.forbes.com,reject
 HOST-SUFFIX,images-dnxlive.com,reject
 HOST-SUFFIX,images.androeed.ru,reject
+HOST,images.barrons.com,reject
 HOST,images.g2crowd.com,reject
 HOST,images.moegoat.com,reject
 HOST,images.samsung.com,reject
@@ -3572,6 +3577,7 @@ HOST,quests.armorgames.com,reject
 HOST,resize-image.vocus.cc,reject
 HOST,resizing.flixster.com,reject
 HOST,resource-accel.fs.com,reject
+HOST,resource.flomoapp.com,reject
 HOST,resource.logitech.com,reject
 HOST,rest.happierleads.com,reject
 HOST,scontent.whatsapp.net,reject
@@ -3921,6 +3927,7 @@ HOST-SUFFIX,contenthub.allstate.com,reject
 HOST,creator-image.javhd.com,reject
 HOST,cw-image-resizer.cwg.tw,reject
 HOST,dd.blackhawknetwork.com,reject
+HOST,digitalassets.tesla.com,reject
 HOST,dlstats.izzyondroid.org,reject
 HOST,doujin-assets.dmm.co.jp,reject
 HOST,eaassets-a.akamaihd.net,reject

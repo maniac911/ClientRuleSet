@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Domestic CDN Domains
-# Last Updated: 2026-11-30T09:07:41.828Z
-# Size: 27
+# Last Updated: 2026-12-06T08:19:37.666Z
+# Size: 46
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,24 +9,42 @@
 # This file contains CDN domains of domestic services that have somewhat optimal performance both in China and abroad.
 # All entries are included in the domestic ruleset as well.
 #
-# $content-hash-v1$:XQsIiXvngaukNoKTjTkkC7ChaPxvnLRTjHLjSZSMMu0$
+# $content-hash-v1$:Cv5V16p59Cu2U1yjTqByX1gHO5k-PiYHb7QTEyjwxas$
 #########################################
+HOST-SUFFIX,qpic.cn,reject
+HOST-SUFFIX,qlogo.cn,reject
 HOST-SUFFIX,tbcdn.cn,reject
+HOST-SUFFIX,gtimg.com,reject
 HOST-SUFFIX,hdslb.com,reject
 HOST-SUFFIX,qhimg.com,reject
 HOST-SUFFIX,qhres.com,reject
 HOST-SUFFIX,zhimg.com,reject
 HOST-SUFFIX,alicdn.com,reject
+HOST-SUFFIX,goproxy.cn,reject
 HOST-SUFFIX,qhimgs.com,reject
 HOST-SUFFIX,qhres2.com,reject
 HOST-SUFFIX,sinaimg.cn,reject
 HOST-SUFFIX,biliimg.com,reject
 HOST-SUFFIX,sinaimg.com,reject
 HOST,c.weixin.com,reject
+HOST-SUFFIX,video.qq.com,reject
 HOST-SUFFIX,360buyimg.com,reject
+HOST-SUFFIX,bilivideo.com,reject
 HOST-SUFFIX,music.126.net,reject
+HOST,ntp.aliyun.com,reject
+HOST-SUFFIX,shangri-la.com,reject
 HOST,www.weixin.com,reject
+HOST,ntp1.aliyun.com,reject
+HOST,ntp2.aliyun.com,reject
+HOST,ntp3.aliyun.com,reject
+HOST,ntp4.aliyun.com,reject
+HOST,ntp5.aliyun.com,reject
+HOST,ntp6.aliyun.com,reject
+HOST,ntp7.aliyun.com,reject
+HOST-SUFFIX,res.netease.com,reject
 HOST-SUFFIX,alipayobjects.com,reject
+HOST-SUFFIX,cloud.tencent.com,reject
+HOST-SUFFIX,fp.ps.netease.com,reject
 HOST,app.jianguoyun.com,reject
 HOST,time.xtracloud.net,reject
 HOST,comet.jianguoyun.com,reject
@@ -37,5 +55,6 @@ HOST,szilinklong.weixin.com,reject
 HOST,szilinkshort.weixin.com,reject
 HOST-SUFFIX,tx-safety-video.acfun.cn,reject
 HOST-SUFFIX,ali-safety-video.acfun.cn,reject
+HOST,mediastatic.tencent-cloud.com,reject
 HOST-WILDCARD,qhimgs?.com,reject
 ################## EOF ##################

@@ -1,19 +1,19 @@
 # maniac911/ClientRuleSet generated rules
 
-Built from fork source commit: f1838e7cebcde94da68d4f30e417314f15df48a3
-Upstream base commit: d7fea5981ee770380f4a588ba1f86f35e7a1a878
-Build-input fingerprint: 1dbd2b1b3d40736aafaad4521b659b0eed76bf2e95cdc9409f7aab26bc1e732d
-Build timestamp (UTC): 2026-11-30T09:08:30Z
-GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/46387229626
+Built from fork source commit: a0e201deb85538019fa4089187e7d344c6ded4da
+Upstream base commit: 113b673c49d9cbca97e4d1bcda02b106cc56ca02
+Build-input fingerprint: 8d7f45973d67e514050c14bb7313a5a3a196758aa9a6bb72a6237c0ac6b4efb0
+Build timestamp (UTC): 2026-12-06T08:20:35Z
+GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/47627041944
 
 Dependency lock upstream-valid: true
 Dependency lock auto-repaired: false
-Dependency source lock SHA256: de036fdc2a0a6f71ab8126a583df689e4fe453518b8443bd1b4fb7628a342cc0
-Dependency resolved lock SHA256: de036fdc2a0a6f71ab8126a583df689e4fe453518b8443bd1b4fb7628a342cc0
+Dependency source lock SHA256: 252e561dacd42b6f03774be37f75ae235910b43fdfa775b5ce48fc0bcb111def
+Dependency resolved lock SHA256: 252e561dacd42b6f03774be37f75ae235910b43fdfa775b5ce48fc0bcb111def
 
-sing-box compiler release: v1.14.6
-sing-box compiler image: ghcr.io/sagernet/sing-box:v1.14.6
-sing-box image digest: ghcr.io/sagernet/sing-box@sha256:c1e01e2d32bfae60218f9678e7367ed7f54a43f581d2414d0c5a2e9eb51fa838
+sing-box compiler release: v1.14.8
+sing-box compiler image: ghcr.io/sagernet/sing-box:v1.14.8
+sing-box image digest: ghcr.io/sagernet/sing-box@sha256:7dc4b49550831228d5160ead9acdff7833e5bc3c5ed843723b2adfa6147f765c
 
 Mihomo compiler release: v1.19.34
 Mihomo compiler image: docker.io/metacubex/mihomo:v1.19.34
@@ -21,8 +21,8 @@ Mihomo image digest: metacubex/mihomo@sha256:4c2495d705f152897a58eac410350f24383
 
 Strict binary compilation: enabled
 sing-box summary: {"srs":72,"jsonFallback":0}
-Mihomo summary: {"domainMRS":10,"domainText":1,"nonIpMRS":16,"nonIpText":26,"ipMRS":12,"ipText":10,"compileFailures":0}
-Binary output counts: {"srs":144,"mrs":38}
+Mihomo summary: {"domainMRS":10,"domainText":1,"nonIpMRS":18,"nonIpText":24,"ipMRS":3,"ipText":19,"compileFailures":0}
+Binary output counts: {"srs":144,"mrs":31}
 
 Integrity files: MANIFEST.json and SHA256SUMS
 

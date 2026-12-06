@@ -9,7 +9,15 @@
     "isEnable": true,
     "list": [
       "c.weixin.com",
+      "ntp.aliyun.com",
       "www.weixin.com",
+      "ntp1.aliyun.com",
+      "ntp2.aliyun.com",
+      "ntp3.aliyun.com",
+      "ntp4.aliyun.com",
+      "ntp5.aliyun.com",
+      "ntp6.aliyun.com",
+      "ntp7.aliyun.com",
       "app.jianguoyun.com",
       "time.xtracloud.net",
       "comet.jianguoyun.com",
@@ -17,7 +25,8 @@
       "shortcloud.weixin.com",
       "registry.npmmirror.com",
       "szilinklong.weixin.com",
-      "szilinkshort.weixin.com"
+      "szilinkshort.weixin.com",
+      "mediastatic.tencent-cloud.com"
     ]
   },
   {
@@ -29,20 +38,30 @@
     "remark": "ClientRuleSet non_ip/domestic_cdn · DOMAIN-SUFFIX · block",
     "isEnable": true,
     "list": [
+      "regexp:(^|\\.)qpic\\.cn$",
+      "regexp:(^|\\.)qlogo\\.cn$",
       "regexp:(^|\\.)tbcdn\\.cn$",
+      "regexp:(^|\\.)gtimg\\.com$",
       "regexp:(^|\\.)hdslb\\.com$",
       "regexp:(^|\\.)qhimg\\.com$",
       "regexp:(^|\\.)qhres\\.com$",
       "regexp:(^|\\.)zhimg\\.com$",
       "regexp:(^|\\.)alicdn\\.com$",
+      "regexp:(^|\\.)goproxy\\.cn$",
       "regexp:(^|\\.)qhimgs\\.com$",
       "regexp:(^|\\.)qhres2\\.com$",
       "regexp:(^|\\.)sinaimg\\.cn$",
       "regexp:(^|\\.)biliimg\\.com$",
       "regexp:(^|\\.)sinaimg\\.com$",
+      "regexp:(^|\\.)video\\.qq\\.com$",
       "regexp:(^|\\.)360buyimg\\.com$",
+      "regexp:(^|\\.)bilivideo\\.com$",
       "regexp:(^|\\.)music\\.126\\.net$",
+      "regexp:(^|\\.)shangri-la\\.com$",
+      "regexp:(^|\\.)res\\.netease\\.com$",
       "regexp:(^|\\.)alipayobjects\\.com$",
+      "regexp:(^|\\.)cloud\\.tencent\\.com$",
+      "regexp:(^|\\.)fp\\.ps\\.netease\\.com$",
       "regexp:(^|\\.)tx-safety-video\\.acfun\\.cn$",
       "regexp:(^|\\.)ali-safety-video\\.acfun\\.cn$"
     ]

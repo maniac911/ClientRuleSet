@@ -1204,9 +1204,11 @@
       "regexp:(^|\\.)orionbrowser\\.com$",
       "regexp:(^|\\.)ovpnleaktest\\.com$",
       "regexp:(^|\\.)privacytest\\.info$",
+      "regexp:(^|\\.)propertyguru\\.com$",
       "regexp:(^|\\.)redditstatic\\.com$",
       "regexp:(^|\\.)reutersmedia\\.net$",
       "regexp:(^|\\.)shutterstock\\.com$",
+      "regexp:(^|\\.)singaporeair\\.com$",
       "regexp:(^|\\.)spankingtube\\.com$",
       "regexp:(^|\\.)surfsharkdns\\.com$",
       "regexp:(^|\\.)surveymonkey\\.com$",
@@ -1245,9 +1247,7 @@
       "regexp:(^|\\.)wikifunctions\\.org$",
       "regexp:(^|\\.)xpressunblock\\.com$",
       "regexp:(^|\\.)adguardaccount\\.com$",
-      "regexp:(^|\\.)cloudflare-dns\\.com$",
-      "regexp:(^|\\.)cloudflareapps\\.com$",
-      "regexp:(^|\\.)cloudfunctions\\.net$"
+      "regexp:(^|\\.)cloudflare-dns\\.com$"
     ]
   },
   {
@@ -1259,6 +1259,8 @@
     "remark": "ClientRuleSet non_ip/global · DOMAIN-SUFFIX 4 · proxy",
     "isEnable": true,
     "list": [
+      "regexp:(^|\\.)cloudflareapps\\.com$",
+      "regexp:(^|\\.)cloudfunctions\\.net$",
       "regexp:(^|\\.)dnsleak\\.asn247\\.net$",
       "regexp:(^|\\.)hubspotstarter\\.net$",
       "regexp:(^|\\.)line-apps-beta\\.com$",

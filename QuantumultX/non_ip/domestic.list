@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Domestic Domains
-# Last Updated: 2026-11-30T09:07:41.827Z
-# Size: 875
+# Last Updated: 2026-12-06T08:19:37.665Z
+# Size: 878
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains known addresses that are avaliable in the Mainland China.
 #
-# $content-hash-v1$:T2JH4w4R4mTMJcs-z0t0u3Mjmuy5edUP2Y745YkzHhU$
+# $content-hash-v1$:fa2TYEu5jxbHvXxBYhbBThrQuQLyqegLi7HDNJfw0dw$
 #########################################
 HOST-SUFFIX,3.cn,reject
 HOST-SUFFIX,6.cn,reject
@@ -376,6 +376,7 @@ HOST-SUFFIX,feizhu.com,reject
 HOST-SUFFIX,fliggy.com,reject
 HOST-SUFFIX,futunn.com,reject
 HOST-SUFFIX,gdtimg.com,reject
+HOST-SUFFIX,goproxy.cn,reject
 HOST-SUFFIX,guancha.cn,reject
 HOST-SUFFIX,hao123.com,reject
 HOST-SUFFIX,haosou.com,reject
@@ -787,6 +788,7 @@ HOST-SUFFIX,oppomobile.com,reject
 HOST-SUFFIX,qyerstatic.com,reject
 HOST-SUFFIX,rednotecdn.com,reject
 HOST,res.viayoo.com,reject
+HOST-SUFFIX,shangri-la.com,reject
 HOST-SUFFIX,steamchina.com,reject
 HOST-SUFFIX,tianyancha.com,reject
 HOST-SUFFIX,toutiaoimg.com,reject
@@ -880,6 +882,7 @@ HOST,gstore.val.manlaxy.com,reject
 HOST,media.cdn.queniuqe.com,reject
 HOST,cdnstatic.tencentcs.com,reject
 HOST-SUFFIX,kingsoft-office-service.com,reject
+HOST,challenges.cloudflare-cn.com,reject
 HOST-SUFFIX,dl.delivery.mp.microsoft.com,reject
 HOST-WILDCARD,qhimgs?.com,reject
 USER-AGENT,%E4%BC%98%E9%85%B7*,reject

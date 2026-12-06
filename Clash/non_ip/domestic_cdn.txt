@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Domestic CDN Domains
-# Last Updated: 2026-11-30T09:07:41.828Z
-# Size: 28
+# Last Updated: 2026-12-06T08:19:37.666Z
+# Size: 47
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,25 +9,43 @@
 # This file contains CDN domains of domestic services that have somewhat optimal performance both in China and abroad.
 # All entries are included in the domestic ruleset as well.
 #
-# $content-hash-v1$:xtxUdeKZohyccFrdWchoL59GB21d2_f2c1oF4rlDrNE$
+# $content-hash-v1$:TaLxyw0zPzntfOVMAJMXg6ggoUadcIfbuZEpXS6aTME$
 #########################################
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,tbcdn.cn
+DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,qhimg.com
 DOMAIN-SUFFIX,qhres.com
 DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,qhimgs.com
 DOMAIN-SUFFIX,qhres2.com
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,sinaimg.com
 DOMAIN,c.weixin.com
+DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,music.126.net
+DOMAIN,ntp.aliyun.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN,www.weixin.com
+DOMAIN,ntp1.aliyun.com
+DOMAIN,ntp2.aliyun.com
+DOMAIN,ntp3.aliyun.com
+DOMAIN,ntp4.aliyun.com
+DOMAIN,ntp5.aliyun.com
+DOMAIN,ntp6.aliyun.com
+DOMAIN,ntp7.aliyun.com
+DOMAIN-SUFFIX,res.netease.com
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,cloud.tencent.com
+DOMAIN-SUFFIX,fp.ps.netease.com
 DOMAIN,app.jianguoyun.com
 DOMAIN,time.xtracloud.net
 DOMAIN,comet.jianguoyun.com
@@ -38,5 +56,6 @@ DOMAIN,szilinklong.weixin.com
 DOMAIN,szilinkshort.weixin.com
 DOMAIN-SUFFIX,tx-safety-video.acfun.cn
 DOMAIN-SUFFIX,ali-safety-video.acfun.cn
+DOMAIN,mediastatic.tencent-cloud.com
 DOMAIN-WILDCARD,qhimgs?.com
 ################## EOF ##################

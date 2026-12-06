@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-11-30T09:07:41.345Z
-# Size: 357
+# Last Updated: 2026-12-06T08:19:37.218Z
+# Size: 354
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,7 +34,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:vf0mXrJ96SM9YmjTcyP-rfXrH_zgJpxACCN1RdlTM18$
+# $content-hash-v1$:-urHafwFIdndxJ-Smswonal38AmTkyP1gJsLaERKWVA$
 #########################################
 HOST-SUFFIX,data,reject
 HOST-SUFFIX,api.bz,reject
@@ -92,7 +92,6 @@ HOST-SUFFIX,holashop.org,reject
 HOST-SUFFIX,lum-bext.com,reject
 HOST-SUFFIX,proxyway.com,reject
 HOST-SUFFIX,taxility.com,reject
-HOST-SUFFIX,amplitude.com,reject
 HOST-SUFFIX,brightvpn.com,reject
 HOST,dns.iqiyi.com,reject
 HOST,doh.iqiyi.com,reject
@@ -100,7 +99,6 @@ HOST-SUFFIX,lambda-ix.net,reject
 HOST-SUFFIX,net.mydays.de,reject
 HOST-SUFFIX,newzgames.com,reject
 HOST-SUFFIX,notifysrv.com,reject
-HOST-SUFFIX,p2ptun.qq.com,reject
 HOST-SUFFIX,thecodeil.com,reject
 HOST-SUFFIX,bright-sdk.com,reject
 HOST-SUFFIX,brightdata.com,reject
@@ -109,7 +107,6 @@ HOST,dns2.q2cdn.com,reject
 HOST,hdns.ksyun.com,reject
 HOST,log.mmstat.com,reject
 HOST-SUFFIX,mynextphone.io,reject
-HOST,tp2p.kg.qq.com,reject
 HOST-SUFFIX,wakuwaku.ne.jp,reject
 HOST-SUFFIX,advertising.com,reject
 HOST-SUFFIX,cnzz.mmstat.com,reject

@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-11-30T09:07:41.348Z
-# Size: 3513
+# Last Updated: 2026-12-06T08:19:37.220Z
+# Size: 3524
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:NvYv-nm9IXjOp8K8Uq9ZMnN45J9BCqKJ8zq8rUv9DT8$
+# $content-hash-v1$:CEu2pvKCi4Fo213l74Ib8aSvnv092_o9B9kkBweLyfE$
 #########################################
 HOST-SUFFIX,fast.com,reject
 HOST,fastme.ir,reject
@@ -195,8 +195,10 @@ HOST,st3.rocketway.it,reject
 HOST,teste.mov.pro.br,reject
 HOST,77.testdebit.info,reject
 HOST,7starinternet.com,reject
+HOST,dus-rtr1.guwin.us,reject
 HOST,iperf.gakijken.nl,reject
 HOST,kami.smartone.com,reject
+HOST,lon-rtr1.guwin.us,reject
 HOST,mirror.nforce.com,reject
 HOST,mns.i-systems.com,reject
 HOST,nico2004canada.de,reject
@@ -295,6 +297,7 @@ HOST,teste.i9va.net.br,reject
 HOST,tnookla.tn.edu.tw,reject
 HOST,two.speed.airc.it,reject
 HOST,vitesse.cogeco.ca,reject
+HOST,waw-rtr1.guwin.us,reject
 HOST,wrlcc.synology.me,reject
 HOST,www.librespeed.fi,reject
 HOST,ch1.chtm.hinet.net,reject
@@ -309,6 +312,7 @@ HOST,fetyl1.seed.net.tw,reject
 HOST,fetzl1.seed.net.tw,reject
 HOST,hc1.chtm.hinet.net,reject
 HOST,hk.mymonitor.space,reject
+HOST,ixr01.ams.guwin.us,reject
 HOST,kh1.chtm.hinet.net,reject
 HOST-SUFFIX,measurementlab.net,reject
 HOST,one.speed.c4g7.com,reject
@@ -847,6 +851,7 @@ HOST,yk-netspeed.nwtel.ca,reject
 HOST,40gspeedtest.mnsi.net,reject
 HOST,armageddon.uvensys.de,reject
 HOST,aus-nperf.verizon.net,reject
+HOST,cellular-st.pttnz.com,reject
 HOST,d-pcommunications.com,reject
 HOST,dallas1.cabospeed.com,reject
 HOST,duncan1.cabospeed.com,reject
@@ -1380,6 +1385,7 @@ HOST,dalspeedtest.rtatel.com,reject
 HOST,denizli.verinomidns.com,reject
 HOST,dgtookla01.fibering.com,reject
 HOST,fast.blackbearfiber.com,reject
+HOST,gigagpon.giganet.com.tr,reject
 HOST,h1speedtest.htelecom.es,reject
 HOST,hasanspts.hascoding.com,reject
 HOST,hizaydin.durunet.com.tr,reject
@@ -2172,6 +2178,7 @@ HOST,speedtest.cloudinet.com.br,reject
 HOST,speedtest.cmltelephone.com,reject
 HOST,speedtest.cns-internet.com,reject
 HOST,speedtest.cyberline.com.br,reject
+HOST,speedtest.dallas.xiber.net,reject
 HOST,speedtest.de.senko.network,reject
 HOST,speedtest.dsgroupmedia.com,reject
 HOST,speedtest.ed.shawcable.net,reject
@@ -2311,6 +2318,7 @@ HOST,172673828273027382738738.de,reject
 HOST,ab-jlh-ookla01.air-band.net,reject
 HOST,ab-thn-ookla01.air-band.net,reject
 HOST,alln-ks-st.highlinefast.com,reject
+HOST,ams.speedtest.flavius.cloud,reject
 HOST,awaelisp.premiumtechiot.com,reject
 HOST,ber.wsqm.telekom-dienste.de,reject
 HOST,ca00svp-speed11.svc.tds.net,reject
@@ -2337,6 +2345,7 @@ HOST,mib-rst-sp1.mibroadband.com,reject
 HOST,mspeedtest.linkceara.com.br,reject
 HOST,nets-mad01.servihosting.net,reject
 HOST,ny00svp-speed11.svc.tds.net,reject
+HOST,nyc.speedtest.flavius.cloud,reject
 HOST,ookla.mci-1.serverforge.org,reject
 HOST,ooklaspeedtest.as198053.net,reject
 HOST,ord-cos1-ookla-1.99.network,reject
@@ -2599,12 +2608,14 @@ HOST,speedtest.isppapagaio.com.br,reject
 HOST,speedtest.la2.gigabitnow.com,reject
 HOST,speedtest.lax.hivelocity.net,reject
 HOST,speedtest.ld7.fdcservers.net,reject
+HOST,speedtest.lilypawdigital.net,reject
 HOST,speedtest.mad.fdcservers.net,reject
 HOST,speedtest.mia.fdcservers.net,reject
 HOST,speedtest.newberlinfiber.net,reject
 HOST,speedtest.nl1.mirhosting.net,reject
 HOST,speedtest.nl3.mirhosting.net,reject
 HOST,speedtest.novateldigital.com,reject
+HOST,speedtest.novatelekom.com.tr,reject
 HOST,speedtest.ollatelecom.com.br,reject
 HOST,speedtest.optyxbroadband.com,reject
 HOST,speedtest.provedoracesso.net,reject

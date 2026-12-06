@@ -310,6 +310,7 @@
       "dl.l.google.com",
       "dl.snipaste.com",
       "dl.vanadium.app",
+      "download.cue.im",
       "dw.uptodown.net",
       "fdisk.5play.app",
       "fr2.rpmfind.net",
@@ -406,8 +407,7 @@
       "debian.anexia.at",
       "debian.carnet.hr",
       "debian.otenet.gr",
-      "debian.uevora.pt",
-      "debian.volia.net"
+      "debian.uevora.pt"
     ]
   },
   {
@@ -419,6 +419,7 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 2 · block",
     "isEnable": true,
     "list": [
+      "debian.volia.net",
       "dl.cloudsmith.io",
       "dl.getaurora.dev",
       "dl.tailscale.com",
@@ -761,6 +762,7 @@
       "pkgs.tailscale.com",
       "registry.npmjs.com",
       "registry.npmjs.org",
+      "releases.astral.sh",
       "repo.ialab.dsu.edu",
       "repo.sleeping.town",
       "repo2.shinjiru.com",
@@ -816,9 +818,7 @@
       "ftp.nara.wide.ad.jp",
       "ftp.piotrkosoft.net",
       "ftp.uni-bayreuth.de",
-      "ftp.uni-hannover.de",
-      "go.opentelemetry.io",
-      "kali.cs.nycu.edu.tw"
+      "ftp.uni-hannover.de"
     ]
   },
   {
@@ -830,6 +830,8 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 3 · block",
     "isEnable": true,
     "list": [
+      "go.opentelemetry.io",
+      "kali.cs.nycu.edu.tw",
       "launcher.mojang.com",
       "lethe.chinstrap.org",
       "level3.blizzard.com",
@@ -1227,9 +1229,7 @@
       "mirror.fi.ossplanet.net",
       "mirror.hostafrica.co.za",
       "mirror.ietlucknow.ac.in",
-      "mirror.intergrid.com.au",
-      "mirror.internode.on.net",
-      "mirror.math.ucdavis.edu"
+      "mirror.intergrid.com.au"
     ]
   },
   {
@@ -1241,6 +1241,8 @@
     "remark": "ClientRuleSet domainset/download · DOMAIN 4 · block",
     "isEnable": true,
     "list": [
+      "mirror.internode.on.net",
+      "mirror.math.ucdavis.edu",
       "mirror.nbtelecom.com.br",
       "mirror.nl.altushost.com",
       "mirror.primelink.net.id",

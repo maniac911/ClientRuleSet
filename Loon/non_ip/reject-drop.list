@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Reject And Drop
-# Last Updated: 2026-11-30T09:07:41.784Z
-# Size: 31
+# Last Updated: 2026-12-06T08:19:37.582Z
+# Size: 30
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file This file contains rules for domain should be used with REJECT-DROP policy.
 #
-# $content-hash-v1$:FRzc1B6M72sD_MJ7oz8i8wd29nxablnk7v6rAI36o1Y$
+# $content-hash-v1$:xQVrxhxS1WaEINCLNSHtL6Us3g4qcDBc9yYu2cA6TWg$
 #########################################
 DOMAIN-SUFFIX,null
 DOMAIN-SUFFIX,jpush.cn
@@ -19,7 +19,6 @@ DOMAIN-SUFFIX,undefined
 DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,trace.qq.com
-DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN,api.segment.io
 DOMAIN-SUFFIX,geo2.adobe.com

@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - General Global Services
-# Last Updated: 2026-11-30T09:07:41.533Z
-# Size: 1276
+# Last Updated: 2026-12-06T08:19:37.395Z
+# Size: 1278
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains rules for services that are NOT available inside the Mainland China.
 #
-# $content-hash-v1$:_mc1Fzp1EXi7E0oJOHgmJaW2iV-3YXxg7_PK_b5dwdA$
+# $content-hash-v1$:qN5AXSJ_9JtGYnF817PSIV9SDLIJYtlanpETbCpHC08$
 #########################################
 HOST-SUFFIX,ac,reject
 HOST-SUFFIX,ai,reject
@@ -1171,9 +1171,11 @@ HOST-SUFFIX,myanimeshelf.com,reject
 HOST-SUFFIX,orionbrowser.com,reject
 HOST-SUFFIX,ovpnleaktest.com,reject
 HOST-SUFFIX,privacytest.info,reject
+HOST-SUFFIX,propertyguru.com,reject
 HOST-SUFFIX,redditstatic.com,reject
 HOST-SUFFIX,reutersmedia.net,reject
 HOST-SUFFIX,shutterstock.com,reject
+HOST-SUFFIX,singaporeair.com,reject
 HOST-SUFFIX,spankingtube.com,reject
 HOST-SUFFIX,surfsharkdns.com,reject
 HOST-SUFFIX,surveymonkey.com,reject
