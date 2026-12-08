@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-12-06T08:19:37.218Z
-# Size: 354
+# Last Updated: 2026-12-08T11:22:51.564Z
+# Size: 361
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,7 +34,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:-urHafwFIdndxJ-Smswonal38AmTkyP1gJsLaERKWVA$
+# $content-hash-v1$:vXcYgt5qoRfcMeisYaDFUuHmS0-NBJJrMjdB2w13Z9I$
 #########################################
 HOST-SUFFIX,data,reject
 HOST-SUFFIX,api.bz,reject
@@ -307,6 +307,13 @@ HOST-KEYWORD,load.tracking.,reject
 HOST-KEYWORD,-mktg.vodafone.com,reject
 HOST-KEYWORD,-business.vodafone.com,reject
 HOST-KEYWORD,-ss.checkoutera.com,reject
+HOST-KEYWORD,thegreatesthits.,reject
+HOST-KEYWORD,load.gtm.,reject
+HOST-KEYWORD,load.sgtm.,reject
+HOST-KEYWORD,load.ss.,reject
+HOST-KEYWORD,load.sst.,reject
+HOST-KEYWORD,load.ssgtm.,reject
+HOST-KEYWORD,load.stape.,reject
 HOST-KEYWORD,wxsnsdy,reject
 HOST-KEYWORD,-fin.meituan.com,reject
 HOST-KEYWORD,adwords,reject

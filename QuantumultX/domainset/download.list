@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Large Files Hosting Domains
-# Last Updated: 2026-12-06T08:19:38.565Z
-# Size: 1970
+# Last Updated: 2026-12-08T11:22:52.820Z
+# Size: 1971
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains for software updating & large file hosting.
 #
-# $content-hash-v1$:He9pFIpU6xojZyIBLNeJ_1I7tiBXvDz57aVLnJ_SEgY$
+# $content-hash-v1$:3Zszojb5hIiklChYxJtqJcEnzld-cTqBkhzTIX3e3CE$
 #########################################
 HOST-SUFFIX,gcr.io,reject
 HOST,ghp.ci,reject
@@ -378,6 +378,7 @@ HOST,dw.uptodown.net,reject
 HOST-SUFFIX,dyn.riotcdn.net,reject
 HOST-SUFFIX,edge.kernel.org,reject
 HOST,fdisk.5play.app,reject
+HOST,files.vmpal.com,reject
 HOST-SUFFIX,finkmirrors.net,reject
 HOST,fr2.rpmfind.net,reject
 HOST,ftp.corbina.net,reject

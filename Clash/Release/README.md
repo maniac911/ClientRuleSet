@@ -8,4 +8,4 @@ Preferred client-facing output.
 - ip/*.mrs: pure CIDR/IP-CIDR/IP-CIDR6, behavior ipcidr.
 - ip/*.txt: mixed rules preserved.
 
-Build summary: {"domainMRS":10,"domainText":1,"nonIpMRS":18,"nonIpText":24,"ipMRS":3,"ipText":19,"compileFailures":0}
+Build summary: {"domainMRS":10,"domainText":1,"nonIpMRS":18,"nonIpText":24,"ipMRS":2,"ipText":20,"compileFailures":0}

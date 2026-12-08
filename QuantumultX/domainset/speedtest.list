@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-06T08:19:37.220Z
-# Size: 3524
+# Last Updated: 2026-12-08T11:22:51.569Z
+# Size: 3529
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:CEu2pvKCi4Fo213l74Ib8aSvnv092_o9B9kkBweLyfE$
+# $content-hash-v1$:LMuGYjh3vDyKqSZpA8pAwv35ERj6VH4jlwO1m8-bmFo$
 #########################################
 HOST-SUFFIX,fast.com,reject
 HOST,fastme.ir,reject
@@ -199,6 +199,7 @@ HOST,dus-rtr1.guwin.us,reject
 HOST,iperf.gakijken.nl,reject
 HOST,kami.smartone.com,reject
 HOST,lon-rtr1.guwin.us,reject
+HOST,mci-rtr1.guwin.us,reject
 HOST,mirror.nforce.com,reject
 HOST,mns.i-systems.com,reject
 HOST,nico2004canada.de,reject
@@ -1893,6 +1894,7 @@ HOST,ookla-ks.mercuryfiber.com,reject
 HOST-SUFFIX,ookla-speedtests.e2ro.com,reject
 HOST,ookla.la.ca.sharktech.net,reject
 HOST,ookla.oriontelecom.com.br,reject
+HOST,ookla.services.proxad.net,reject
 HOST,ookla1.1und1-mobilfunk.de,reject
 HOST,ookla2.1und1-mobilfunk.de,reject
 HOST,ookla3.1und1-mobilfunk.de,reject
@@ -2336,6 +2338,7 @@ HOST,hizgaziantep.durunet.com.tr,reject
 HOST,ihgtelecom.brsserver.com.br,reject
 HOST,ipl3pt.syd.ops.aspac.uu.net,reject
 HOST,itanetwork.brsserver.com.br,reject
+HOST,kc.speedtest.rustbanned.net,reject
 HOST,lax-cos2-ookla-1.99.network,reject
 HOST,lmb1-ookla.perf.fastedge.it,reject
 HOST,madvpdspeedtesta.voiped.com,reject
@@ -2472,6 +2475,7 @@ HOST,speedtesthost.sasknet.sk.ca,reject
 HOST,speedtestla.gethotwired.com,reject
 HOST,speedtestlon.telefonica.com,reject
 HOST,srv12.mtlcx03.fibrenoire.ca,reject
+HOST,st02.speedtest.techminds.ca,reject
 HOST,stbarriewireless.rogers.com,reject
 HOST,stbowmanville.netcrawler.ca,reject
 HOST,stguelphwireless.rogers.com,reject
@@ -3475,6 +3479,7 @@ HOST,speedtest01-cty-gfld-ma-prod.gcet.net,reject
 HOST,speedtest1.ric1.va.hostedbackbone.net,reject
 HOST,speedtestbirpara.meghbelabroadband.in,reject
 HOST,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe,reject
+HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,reject
 HOST,7h15_ru1353t_1s_m4d3_by_5ukk4w.skk.moe,reject
 HOST,los-angeles-speedtest.reliablesite.net,reject
 HOST,navegaooklafortaleza.navegamais.com.br,reject
