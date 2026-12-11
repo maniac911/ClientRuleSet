@@ -2,8 +2,8 @@
   "source_sha": "fad2f965addc7d8ac26d5081f0522e6072d2d6a8",
   "upstream_sha": "29005b65d6727d17c4fc30672389fcecaace9e75",
   "build_input_fingerprint": "224340762abc2b13ce2e9f5b9422765fafeafbc3317780989ff8b45bf2bc3c84",
-  "built_at": "2026-12-08T11:23:47Z",
-  "run_url": "https://github.com/maniac911/ClientRuleSet/actions/runs/48048666151",
+  "built_at": "2026-12-11T15:56:07Z",
+  "run_url": "https://github.com/maniac911/ClientRuleSet/actions/runs/48818337941",
   "strict_binary_compilation": true,
   "dependency_lock": {
     "upstream_lockfile_was_valid": true,
@@ -16,9 +16,9 @@
     "mrs": 30
   },
   "sing_box": {
-    "release": "v1.14.8",
-    "image": "ghcr.io/sagernet/sing-box:v1.14.8",
-    "digest": "ghcr.io/sagernet/sing-box@sha256:7dc4b49550831228d5160ead9acdff7833e5bc3c5ed843723b2adfa6147f765c",
+    "release": "v1.14.9",
+    "image": "ghcr.io/sagernet/sing-box:v1.14.9",
+    "digest": "ghcr.io/sagernet/sing-box@sha256:50b11435f399d25940b5e78abd313a0b6b5a53a7e2ad0394180c8bdef1fa742f",
     "summary": {
       "srs": 72,
       "jsonFallback": 0

@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Microsoft CDN
-# Last Updated: 2026-12-08T11:22:53.255Z
-# Size: 52
+# Last Updated: 2026-12-11T15:54:47.371Z
+# Size: 49
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -11,7 +11,7 @@
 # This file contains data from:
 #   - https://github.com/felixonmars/dnsmasq-china-list
 #
-# $content-hash-v1$:ARt6VssKktShSkkJ98VdTeSRV6IyLRVaMoF0Zay59I8$
+# $content-hash-v1$:sj2hsj4z8T2XmVmJYQMgesJeV1Z1wde0pEeEIrK6xDo$
 #########################################
 HOST-SUFFIX,sdx.microsoft.com,reject
 HOST,res.cdn.office.net,reject
@@ -30,7 +30,6 @@ HOST-SUFFIX,vz.download.prss.microsoft.com,reject
 HOST-SUFFIX,lex.download.prss.microsoft.com,reject
 HOST-SUFFIX,mbs.download.prss.microsoft.com,reject
 HOST-SUFFIX,rsm.download.prss.microsoft.com,reject
-HOST-SUFFIX,msdn.download.prss.microsoft.com,reject
 HOST-SUFFIX,myvs.download.prss.microsoft.com,reject
 HOST-SUFFIX,volic.download.prss.microsoft.com,reject
 HOST-SUFFIX,lexuat.download.prss.microsoft.com,reject
@@ -38,7 +37,6 @@ HOST-SUFFIX,oemsoc.download.prss.microsoft.com,reject
 HOST-SUFFIX,vscode.download.prss.microsoft.com,reject
 HOST-SUFFIX,windbg.download.prss.microsoft.com,reject
 HOST-SUFFIX,download.visualstudio.microsoft.com,reject
-HOST-SUFFIX,surface.download.prss.microsoft.com,reject
 HOST-SUFFIX,cbdstest.download.prss.microsoft.com,reject
 HOST-SUFFIX,software.download.prss.microsoft.com,reject
 HOST-SUFFIX,surface.downloads.prss.microsoft.com,reject
@@ -57,7 +55,6 @@ HOST-SUFFIX,itacademyuat.download.prss.microsoft.com,reject
 HOST-SUFFIX,officemktuat.download.prss.microsoft.com,reject
 HOST-SUFFIX,azurestackhub.download.prss.microsoft.com,reject
 HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com,reject
-HOST-SUFFIX,collaborateppe.download.prss.microsoft.com,reject
 HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com,reject
 HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com,reject
 HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com,reject

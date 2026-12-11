@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-08T11:22:51.569Z
-# Size: 3529
+# Last Updated: 2026-12-11T15:54:45.534Z
+# Size: 3548
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:LMuGYjh3vDyKqSZpA8pAwv35ERj6VH4jlwO1m8-bmFo$
+# $content-hash-v1$:tkUFJQzy9zfhWIqYCWwVuMTEIMQZLhLQZRXpIDNjPuQ$
 #########################################
 HOST-SUFFIX,fast.com,reject
 HOST,fastme.ir,reject
@@ -188,6 +188,7 @@ HOST,spt1.seed.net.tw,reject
 HOST,spx.r2mpe.com.br,reject
 HOST,st-fmt.midco.net,reject
 HOST,st-lwr.midco.net,reject
+HOST,st1.cfhcable.net,reject
 HOST,st1.osawi.com.tr,reject
 HOST,st1.scaleway.com,reject
 HOST,st20.netspeed.tr,reject
@@ -304,6 +305,7 @@ HOST,www.librespeed.fi,reject
 HOST,ch1.chtm.hinet.net,reject
 HOST,ds19.vipconnect.mx,reject
 HOST,eregli.flix.net.tr,reject
+HOST,fetcy1.seed.net.tw,reject
 HOST,fetdl2.seed.net.tw,reject
 HOST,fetkt1.seed.net.tw,reject
 HOST,fetml1.seed.net.tw,reject
@@ -473,6 +475,7 @@ HOST,sp1.sellnett.com.br,reject
 HOST,sp1.snsinternet.com,reject
 HOST,sp1.suprinet.net.br,reject
 HOST,sp2.clouddesktop.in,reject
+HOST,speed.ambalanet.com,reject
 HOST,speed.datahouse.net,reject
 HOST,speed.fs-it.systems,reject
 HOST,speed.malang.net.in,reject
@@ -898,6 +901,7 @@ HOST,ncc-speed.kbro.com.tw,reject
 HOST,nico2004-speedtest.de,reject
 HOST,ntp-speed.kbro.com.tw,reject
 HOST,nty-speed.kbro.com.tw,reject
+HOST,ookla-lhr.as36231.net,reject
 HOST,ookla.cozycritters.eu,reject
 HOST,ookla.kernwifi.com.au,reject
 HOST,ookla.mthnetworks.com,reject
@@ -2422,6 +2426,7 @@ HOST,speedtest.lax01.xfernet.net,reject
 HOST,speedtest.lax1.nitelusa.net,reject
 HOST,speedtest.linkselect.com.br,reject
 HOST,speedtest.logonbroadband.in,reject
+HOST,speedtest.lsan.ca.ogital.ai,reject
 HOST,speedtest.miam.fl.wtsky.net,reject
 HOST,speedtest.milaninternet.com,reject
 HOST,speedtest.mobtelecom.com.br,reject
@@ -2476,6 +2481,20 @@ HOST,speedtestla.gethotwired.com,reject
 HOST,speedtestlon.telefonica.com,reject
 HOST,srv12.mtlcx03.fibrenoire.ca,reject
 HOST,st02.speedtest.techminds.ca,reject
+HOST,st06.speedtest.techminds.ca,reject
+HOST,st08.speedtest.techminds.ca,reject
+HOST,st09.speedtest.techminds.ca,reject
+HOST,st11.speedtest.techminds.ca,reject
+HOST,st12.speedtest.techminds.ca,reject
+HOST,st15.speedtest.techminds.ca,reject
+HOST,st18.speedtest.techminds.ca,reject
+HOST,st28.speedtest.techminds.ca,reject
+HOST,st31.speedtest.techminds.ca,reject
+HOST,st32.speedtest.techminds.ca,reject
+HOST,st33.speedtest.techminds.ca,reject
+HOST,st36.speedtest.techminds.ca,reject
+HOST,st37.speedtest.techminds.ca,reject
+HOST,st38.speedtest.techminds.ca,reject
 HOST,stbarriewireless.rogers.com,reject
 HOST,stbowmanville.netcrawler.ca,reject
 HOST,stguelphwireless.rogers.com,reject
