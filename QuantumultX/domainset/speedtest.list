@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-11T15:54:45.534Z
-# Size: 3548
+# Last Updated: 2026-12-12T15:10:21.148Z
+# Size: 3551
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:tkUFJQzy9zfhWIqYCWwVuMTEIMQZLhLQZRXpIDNjPuQ$
+# $content-hash-v1$:3fBLNMv5tOKlXbZRDyPRmRafYm_qZoALqJBBr_XmwXo$
 #########################################
 HOST-SUFFIX,fast.com,reject
 HOST,fastme.ir,reject
@@ -2405,6 +2405,7 @@ HOST,speedtest.buzzbroadband.com,reject
 HOST,speedtest.cenosnetworks.net,reject
 HOST,speedtest.chi.sharktech.net,reject
 HOST,speedtest.chi1.nitelusa.net,reject
+HOST,speedtest.chicago.xiber.net,reject
 HOST,speedtest.coliseunet.com.br,reject
 HOST,speedtest.connectbv8.com.br,reject
 HOST,speedtest.connectjasper.com,reject
@@ -3211,6 +3212,7 @@ HOST,ookla.jgainterlinktelecom.com.br,reject
 HOST,ooklaspeedtest.wilcowireless.com,reject
 HOST,pri-r450-speedtest.metrocomm.com,reject
 HOST,puteaux3.d2m.c2d.liveservices.fr,reject
+HOST,qoeookla-albq-01.sys.comcast.net,reject
 HOST,qoeookla-mimi-01.sys.comcast.net,reject
 HOST,qoeookla-ncst-01.sys.comcast.net,reject
 HOST,qoeookla-rmnd-01.sys.comcast.net,reject
@@ -3538,6 +3540,7 @@ HOST,speedtest.mirror.serversaustralia.com.au,reject
 HOST,st-zonguldakeregli-1.turksatkablo.com.tr,reject
 HOST,tampfl-speedtest-ookla-01.st.charter.com,reject
 HOST,ukms-speedtest-newyork.tropicalgames.net,reject
+HOST,speedtest-albuquerque.resoundnetworks.com,reject
 HOST,speedtest-mel.vic.au.hostuniversal.com.au,reject
 HOST,speedtest-syd.nsw.au.hostuniversal.com.au,reject
 HOST,chich0003ooklaspeedtestserver01.wiline.com,reject

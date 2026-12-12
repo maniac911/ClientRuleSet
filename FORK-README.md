@@ -3,8 +3,8 @@
 Built from fork source commit: fad2f965addc7d8ac26d5081f0522e6072d2d6a8
 Upstream base commit: 29005b65d6727d17c4fc30672389fcecaace9e75
 Build-input fingerprint: 224340762abc2b13ce2e9f5b9422765fafeafbc3317780989ff8b45bf2bc3c84
-Build timestamp (UTC): 2026-12-11T15:56:07Z
-GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/48818337941
+Build timestamp (UTC): 2026-12-12T15:12:34Z
+GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/48989454597
 
 Dependency lock upstream-valid: true
 Dependency lock auto-repaired: false
@@ -15,9 +15,9 @@ sing-box compiler release: v1.14.9
 sing-box compiler image: ghcr.io/sagernet/sing-box:v1.14.9
 sing-box image digest: ghcr.io/sagernet/sing-box@sha256:50b11435f399d25940b5e78abd313a0b6b5a53a7e2ad0394180c8bdef1fa742f
 
-Mihomo compiler release: v1.19.34
-Mihomo compiler image: docker.io/metacubex/mihomo:v1.19.34
-Mihomo image digest: metacubex/mihomo@sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532
+Mihomo compiler release: v1.19.35
+Mihomo compiler image: docker.io/metacubex/mihomo:v1.19.35
+Mihomo image digest: metacubex/mihomo@sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40
 
 Strict binary compilation: enabled
 sing-box summary: {"srs":72,"jsonFallback":0}
