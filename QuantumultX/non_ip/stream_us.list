@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Stream Services: North America
-# Last Updated: 2026-12-12T15:10:21.174Z
-# Size: 52
+# Last Updated: 2026-12-14T14:59:21.699Z
+# Size: 49
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,6 @@
 # - Fox Now
 # - Fox+
 # - Hulu
-# - Hulu Japan
 # - Vudu
 # - Pluto TV
 # - SHOWTIME
@@ -20,10 +19,9 @@
 # - Crackle
 # - Tubi TV
 #
-# $content-hash-v1$:PBtdEZY7-ql0-UMy199ovWA64GmCwWYdkuTwEV73mhs$
+# $content-hash-v1$:BbfSnOd_6tEikmA-fCWediSVLGLViFXEasx2eABQwlk$
 #########################################
 HOST-SUFFIX,fox.com,reject
-HOST-SUFFIX,hulu.jp,reject
 HOST-SUFFIX,hulu.tv,reject
 HOST-SUFFIX,hulu.us,reject
 HOST-SUFFIX,sho.com,reject
@@ -34,7 +32,6 @@ HOST-SUFFIX,pluto.tv,reject
 HOST,vudu.com,reject
 HOST-SUFFIX,dnitv.com,reject
 HOST-SUFFIX,foxdcg.com,reject
-HOST-SUFFIX,happyon.jp,reject
 HOST-SUFFIX,huluim.com,reject
 HOST,tubitv.com,reject
 HOST-SUFFIX,uplynk.com,reject
@@ -44,7 +41,6 @@ HOST-SUFFIX,showtime.com,reject
 HOST-SUFFIX,cbsivideo.com,reject
 HOST-SUFFIX,disco-api.com,reject
 HOST-SUFFIX,encoretvb.com,reject
-HOST-SUFFIX,hjholdings.jp,reject
 HOST-SUFFIX,peacocktv.com,reject
 HOST-SUFFIX,cbsaavideo.com,reject
 HOST-SUFFIX,hulustream.com,reject

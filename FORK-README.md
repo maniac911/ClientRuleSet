@@ -1,10 +1,10 @@
 # maniac911/ClientRuleSet generated rules
 
-Built from fork source commit: fad2f965addc7d8ac26d5081f0522e6072d2d6a8
-Upstream base commit: 29005b65d6727d17c4fc30672389fcecaace9e75
-Build-input fingerprint: 224340762abc2b13ce2e9f5b9422765fafeafbc3317780989ff8b45bf2bc3c84
-Build timestamp (UTC): 2026-12-12T15:12:34Z
-GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/48989454597
+Built from fork source commit: fa984540ee74bb6a286673a82ea64c45fa7c3249
+Upstream base commit: 102762a0ad4c6be6c749762bf0eba2ac006d09ae
+Build-input fingerprint: 4a09488aa39ea8ac495359e19ddcc0cbf68f069ac1472023c699103da4652512
+Build timestamp (UTC): 2026-12-14T15:00:37Z
+GitHub Actions run: https://github.com/maniac911/ClientRuleSet/actions/runs/49315128845
 
 Dependency lock upstream-valid: true
 Dependency lock auto-repaired: false

@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Stream Services: North America
-# Last Updated: 2026-12-12T15:10:21.174Z
-# Size: 52
+# Last Updated: 2026-12-14T14:59:21.699Z
+# Size: 49
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,6 @@
 # - Fox Now
 # - Fox+
 # - Hulu
-# - Hulu Japan
 # - Vudu
 # - Pluto TV
 # - SHOWTIME
@@ -20,10 +19,9 @@
 # - Crackle
 # - Tubi TV
 #
-# $content-hash-v1$:NN1dfFBRXto6i1ScJ1APdGtrDLLjGjAKUTRdCvRs1wQ$
+# $content-hash-v1$:hCHgfzZS2cJ7JuCcvu02w3XKcusTxuBmUKd8E7qA5xE$
 #########################################
 DOMAIN-SUFFIX,fox.com
-DOMAIN-SUFFIX,hulu.jp
 DOMAIN-SUFFIX,hulu.tv
 DOMAIN-SUFFIX,hulu.us
 DOMAIN-SUFFIX,sho.com
@@ -34,7 +32,6 @@ DOMAIN-SUFFIX,pluto.tv
 DOMAIN,vudu.com
 DOMAIN-SUFFIX,dnitv.com
 DOMAIN-SUFFIX,foxdcg.com
-DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,huluim.com
 DOMAIN,tubitv.com
 DOMAIN-SUFFIX,uplynk.com
@@ -44,7 +41,6 @@ DOMAIN-SUFFIX,showtime.com
 DOMAIN-SUFFIX,cbsivideo.com
 DOMAIN-SUFFIX,disco-api.com
 DOMAIN-SUFFIX,encoretvb.com
-DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,cbsaavideo.com
 DOMAIN-SUFFIX,hulustream.com

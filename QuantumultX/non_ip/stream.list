@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Stream Services: All
-# Last Updated: 2026-12-12T15:10:21.174Z
-# Size: 335
+# Last Updated: 2026-12-14T14:59:21.698Z
+# Size: 338
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -30,6 +30,7 @@
 # - HBO Asia
 # - Himalaya FM
 # - Hulu
+# - Hulu Japan
 # - HWTV
 # - iQiYi Global
 # - ITV
@@ -67,7 +68,7 @@
 # - YouTube
 # - YouTube Music
 #
-# $content-hash-v1$:WbWigfkS-k8c_fGxmOrnokcBmrwRBQWEaXSanwdJnh0$
+# $content-hash-v1$:tQa5qrpOJY5A6N1JUb8_n86eTIMc-6m9HMCDAK6plbI$
 #########################################
 HOST-SUFFIX,iq.com,reject
 HOST-SUFFIX,kfs.io,reject
@@ -78,6 +79,7 @@ HOST-SUFFIX,5itv.tv,reject
 HOST-SUFFIX,dmm.com,reject
 HOST-SUFFIX,fox.com,reject
 HOST-SUFFIX,hbo.com,reject
+HOST-SUFFIX,hulu.jp,reject
 HOST-SUFFIX,hulu.tv,reject
 HOST-SUFFIX,hulu.us,reject
 HOST-SUFFIX,itv.com,reject
@@ -126,6 +128,7 @@ HOST-SUFFIX,deezer.com,reject
 HOST-SUFFIX,dssott.com,reject
 HOST-SUFFIX,fanfox.net,reject
 HOST-SUFFIX,foxdcg.com,reject
+HOST-SUFFIX,happyon.jp,reject
 HOST-SUFFIX,hbomax.com,reject
 HOST-SUFFIX,hbonow.com,reject
 HOST-SUFFIX,huluim.com,reject
@@ -194,6 +197,7 @@ HOST-SUFFIX,encoretvb.com,reject
 HOST-SUFFIX,ext-twitch.tv,reject
 HOST-SUFFIX,hbogoasia.com,reject
 HOST-SUFFIX,hbomaxcdn.com,reject
+HOST-SUFFIX,hjholdings.jp,reject
 HOST-SUFFIX,ibytedtos.com,reject
 HOST-SUFFIX,indaznlab.com,reject
 HOST-SUFFIX,mytvsuper.com,reject
