@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-14T14:59:21.678Z
-# Size: 3556
+# Last Updated: 2026-12-16T11:59:58.004Z
+# Size: 3567
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:YPy3l5MUIRoSeBhMOB8uxfQxd89vFGhYpJDrL0noq_w$
+# $content-hash-v1$:rWcI_1vtsXRKSwNDjiK9oyfHaQhPK2ra4o8tgpxvJ08$
 #########################################
 HOST-SUFFIX,fast.com,reject
 HOST,fastme.ir,reject
@@ -197,6 +197,7 @@ HOST,teste.mov.pro.br,reject
 HOST,77.testdebit.info,reject
 HOST,7starinternet.com,reject
 HOST,dus-rtr1.guwin.us,reject
+HOST,iad-rtr1.guwin.us,reject
 HOST,iperf.gakijken.nl,reject
 HOST,kami.smartone.com,reject
 HOST,lon-rtr1.guwin.us,reject
@@ -1221,6 +1222,7 @@ HOST,speedtest.cytranet.net,reject
 HOST,speedtest.datos101.com,reject
 HOST,speedtest.differnet.es,reject
 HOST,speedtest.drie-host.nl,reject
+HOST,speedtest.dropmail.icu,reject
 HOST,speedtest.durgawifi.in,reject
 HOST,speedtest.e-net.net.in,reject
 HOST,speedtest.einet.etc.br,reject
@@ -1268,6 +1270,7 @@ HOST,speedtest.micron21.com,reject
 HOST-SUFFIX,speedtest.mire.sfr.net,reject
 HOST,speedtest.mismenet.net,reject
 HOST,speedtest.mixam.com.br,reject
+HOST,speedtest.moklav.co.jp,reject
 HOST,speedtest.net360.cloud,reject
 HOST,speedtest.netflash.net,reject
 HOST,speedtest.netzwerge.de,reject
@@ -2483,21 +2486,28 @@ HOST,speedtestla.gethotwired.com,reject
 HOST,speedtestlon.telefonica.com,reject
 HOST,srv12.mtlcx03.fibrenoire.ca,reject
 HOST,st02.speedtest.techminds.ca,reject
+HOST,st03.speedtest.techminds.ca,reject
+HOST,st05.speedtest.techminds.ca,reject
 HOST,st06.speedtest.techminds.ca,reject
 HOST,st07.speedtest.techminds.ca,reject
 HOST,st08.speedtest.techminds.ca,reject
 HOST,st09.speedtest.techminds.ca,reject
 HOST,st11.speedtest.techminds.ca,reject
 HOST,st12.speedtest.techminds.ca,reject
+HOST,st13.speedtest.techminds.ca,reject
 HOST,st14.speedtest.techminds.ca,reject
 HOST,st15.speedtest.techminds.ca,reject
+HOST,st17.speedtest.techminds.ca,reject
 HOST,st18.speedtest.techminds.ca,reject
+HOST,st22.speedtest.techminds.ca,reject
+HOST,st24.speedtest.techminds.ca,reject
 HOST,st26.speedtest.techminds.ca,reject
 HOST,st27.speedtest.techminds.ca,reject
 HOST,st28.speedtest.techminds.ca,reject
 HOST,st31.speedtest.techminds.ca,reject
 HOST,st32.speedtest.techminds.ca,reject
 HOST,st33.speedtest.techminds.ca,reject
+HOST,st35.speedtest.techminds.ca,reject
 HOST,st36.speedtest.techminds.ca,reject
 HOST,st37.speedtest.techminds.ca,reject
 HOST,st38.speedtest.techminds.ca,reject
@@ -2968,6 +2978,7 @@ HOST,speedtest.accessoninternet.com,reject
 HOST,speedtest.ade01.launtel.net.au,reject
 HOST,speedtest.amazonasfiber.com.br,reject
 HOST,speedtest.amazontelecom.com.br,reject
+HOST,speedtest.ash.rolltide.network,reject
 HOST,speedtest.atl1.jmfnetworks.net,reject
 HOST,speedtest.belmontcountygig.com,reject
 HOST,speedtest.bigventuresmedia.com,reject
